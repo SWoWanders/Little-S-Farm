@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.littlesfarm",
+  "appName": "Little Steve's Farm",
+  "webDir": "www",
+  "backgroundColor": "#0E1420",
+  "android": {
+    "allowMixedContent": false
+  }
+}
